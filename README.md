@@ -62,7 +62,10 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexxanndR&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="180" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlexxanndR&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/512BD4/AlexxanndR" alt="Contribution graph" width="90%" />
 </p>
 
 ---
