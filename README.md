@@ -56,12 +56,12 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlexxanndR&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats-psi-steel.vercel.app/api?username=AlexxanndR&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlexxanndR&theme=tokyonight&hide_border=true" alt="Streak stats" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexxanndR&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="180" />
+  <img src="https://github-readme-stats-psi-steel.vercel.app/api/top-langs/?username=AlexxanndR&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="180" />
 </p>
 
 <p align="center">
